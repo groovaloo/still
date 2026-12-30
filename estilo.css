@@ -41,7 +41,7 @@ p{margin:0 0 1.1rem;max-width:62ch}
 .factos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2rem 3.5rem;margin-top:1.8rem}
 .fontes{font-size:1.05rem}
 figure{margin:0}figcaption{margin-top:.9rem;font-size:1.1rem;max-width:62ch}
-.foto img{width:100%;max-height:78vh;object-fit:cover}
+.foto img{max-width:100%;height:auto}
 .creditos p{font-size:1.1rem;margin-bottom:.5rem}
 .fim{background:var(--tinta);color:var(--papel);font-size:1.1rem}
 .redes{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1.6rem}
